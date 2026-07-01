@@ -86,7 +86,7 @@ The **Multi-Agents AI System from Scratch** is a Python-based application levera
    - **Sanitize Validator Agent:** Ensures all PHI has been removed.
 
 6. **Logger**
-   - Records all interactions, inputs, outputs, and errors.
+   - Records all interactions, inputs, outputs, and errors. 
    - Facilitates monitoring and debugging.
 
 ## Agents
