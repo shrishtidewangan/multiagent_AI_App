@@ -87,7 +87,7 @@ The **Multi-Agents AI System from Scratch** is a Python-based application levera
 
 6. **Logger**
    - Records all interactions, inputs, outputs, and errors. 
-   - Facilitates monitoring and debugging.
+   - Facilitates monitoring and debugging..
 
 ## Agents
 
