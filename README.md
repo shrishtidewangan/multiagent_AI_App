@@ -4,20 +4,6 @@ This Python-based app leverages OpenAI's GPT-4o model with a simple Streamlit we
 
 ![ Multi Agent AI App](logo.png)
 
-## Table of Contents
-
-- [Overview](#overview)
-- [Features](#features)
-- [Architecture](#architecture)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Agents](#agents)
-  - [Main Agents](#main-agents)
-  - [Validator Agents](#validator-agents)
-- [Logging](#logging)
-- [Contributing](#contributing)
-- [License](#license)
-- [Acknowledgements](#acknowledgements)
 
 ## Overview
 
@@ -100,83 +86,8 @@ The **Multi-Agents AI System from Scratch** is a Python-based application levera
    - **Sanitize Validator Agent:** Ensures all PHI has been removed.
 
 6. **Logger**
-   - Records all interactions, inputs, outputs, and errors.
-   - Facilitates monitoring and debugging.
-
-## Installation
-
-### Prerequisites
-
-- **Python 3.8 or higher**: [Download Python](https://www.python.org/downloads/)
-- **OpenAI API Access**: [Sign up for OpenAI's API](https://platform.openai.com/signup)
-
-### Steps
-
-1. **Clone the Repository**
-
-   ```bash
-   git clone https://github.com/GURPREETKAURJETHRA/Multi-Agent-AI-App.git
-   cd Multi-Agent-AI-App
-   ```
-
-2. **Create a Virtual Environment**
-
-   ```bash
-   python3 -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
-
-3. **Install Dependencies**
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Set Up Environment Variables**
-
-   Create a `.env` file in the project root:
-
-   ```dotenv
-   OPENAI_API_KEY=your-api-key-here
-   ```
-
-   Alternatively, set the environment variable directly:
-
-   - **Unix/MacOS:**
-
-     ```bash
-     export OPENAI_API_KEY='your-api-key-here'
-     ```
-
-   - **Windows:**
-
-     ```bash
-     set OPENAI_API_KEY=your-api-key-here
-     ```
-
-## Usage
-
-1. **Activate the Virtual Environment**
-
-   ```bash
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
-
-2. **Run the Streamlit App**
-
-   ```bash
-   streamlit run app.py
-   ```
-
-3. **Access the App**
-
-   Open the URL provided by Streamlit (usually `http://localhost:8501`) in your web browser.
-
-4. **Interact with the Tasks**
-
-   - **Summarize Medical Text:** Input medical texts to receive concise summaries.
-   - **Write and Refine Research Article:** Provide a topic and optional outline to generate and refine research articles.
-   - **Sanitize Medical Data (PHI):** Input medical data to remove sensitive information.
+   - Records all interactions, inputs, outputs, and errors. 
+   - Facilitates monitoring and debugging..
 
 ## Agents
 
@@ -208,53 +119,4 @@ The **Multi-Agents AI System from Scratch** is a Python-based application levera
   - **Function:** Ensures that all PHI has been removed from sanitized data.
   - **Usage:** Receives original and sanitized data to verify PHI removal.
 
-## Logging
 
-- **Location:** Logs are stored in the `logs/` directory.
-- **Files:**
-  - `multi_agent_system.log`: Contains detailed logs for monitoring and debugging.
-- **Configuration:** Logging is handled using the `loguru` library, configured in `utils/logger.py`.
-
-## Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. **Fork the Repository**
-2. **Create a Feature Branch**
-
-   ```bash
-   git checkout -b feature/YourFeature
-   ```
-
-3. **Commit Your Changes**
-
-   ```bash
-   git commit -m "Add your feature"
-   ```
-
-4. **Push to the Branch**
-
-   ```bash
-   git push origin feature/YourFeature
-   ```
-
-5. **Open a Pull Request**
-   
-
-## Acknowledgements
-
-- [OpenAI](https://openai.com/) for providing the GPT-4 model.
-- [Streamlit](https://streamlit.io/) for the web application framework.
-- [Loguru](https://github.com/Delgan/loguru) for the logging library.
-- Inspired by collaborative multi-agent system architectures and prompt engineering techniques like Chain-of-Thought (CoT) and ReAct.
-
-## ©️ License 🪪 
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-
-#### **If you like this LLM Project do drop ⭐ to this repo**
-#### Follow me on [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gurpreetkaurjethra/) &nbsp; [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GURPREETKAURJETHRA/)
-
----
