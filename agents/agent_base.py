@@ -35,7 +35,7 @@ class AgentBase(ABC):
                     temperature=temperature,
                     max_tokens=max_tokens,
                 )
-                reply = response.choices[0].message
+                reply = response.choices[0].message.content
                 if self.verbose:
                     logger.info(f"[{self.name}] Received response: {reply}")
                 return reply

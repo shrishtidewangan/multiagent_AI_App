@@ -107,8 +107,9 @@ def sanitize_data_section(agent_manager):
             with st.spinner("Sanitizing data..."):
                 try:
                     sanitized_data = main_agent.execute(medical_data)
+                    sanitized_text = sanitized_data.get("content", sanitized_data) if isinstance(sanitized_data, dict) else sanitized_data
                     st.subheader("Sanitized Data:")
-                    st.write(sanitized_data)
+                    st.markdown(sanitized_text)
                 except Exception as e:
                     st.error(f"Error: {e}")
                     logger.error(f"SanitizeDataAgent Error: {e}")
@@ -116,9 +117,10 @@ def sanitize_data_section(agent_manager):
 
             with st.spinner("Validating sanitized data..."):
                 try:
-                    validation = validator_agent.execute(original_data=medical_data, sanitized_data=sanitized_data)
+                    validation = validator_agent.execute(original_data=medical_data, sanitized_data=sanitized_text)
+                    validation_text = validation.get("content", validation) if isinstance(validation, dict) else validation
                     st.subheader("Validation:")
-                    st.write(validation)
+                    st.markdown(validation_text)
                 except Exception as e:
                     st.error(f"Validation Error: {e}")
                     logger.error(f"SanitizeDataValidatorAgent Error: {e}")
